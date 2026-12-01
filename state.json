@@ -5,13 +5,10 @@
     "CGV|아이맥스|어벤져스|notice|4dx,imax,screenx,돌비,스크린x,아이맥스,예매,오픈",
     "MB1351|돌비시네마|어벤져스|schedule"
   ],
-  "block_warned": true,
-  "blocked": true,
-  "blocked_at": "2026-12-02T07:00:46+09:00",
-  "blocked_sites": [
-    "공고",
-    "예매목록"
-  ],
+  "block_warned": false,
+  "blocked": false,
+  "blocked_at": null,
+  "blocked_sites": [],
   "blocked_until": {},
   "gates": {
     "0059": {
@@ -71,8 +68,8 @@
   "initialized": true,
   "last_block_warn": 1796162446.2696168,
   "last_full_scan": "2026-12-02T07:42:22+09:00",
-  "last_run": "2026-12-02T07:58:25+09:00",
-  "run_no": 82800,
+  "last_run": "2026-12-02T08:03:51+09:00",
+  "run_no": 82804,
   "screen_counts": {},
   "seen": [
     "D|0089|20261205",
