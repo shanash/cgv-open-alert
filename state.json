@@ -70,9 +70,9 @@
   },
   "initialized": true,
   "last_block_warn": 1796162446.2696168,
-  "last_full_scan": "2026-12-02T19:00:41+09:00",
-  "last_run": "2026-12-02T19:03:39+09:00",
-  "run_no": 83122,
+  "last_full_scan": "2026-12-02T19:31:40+09:00",
+  "last_run": "2026-12-02T19:33:43+09:00",
+  "run_no": 83125,
   "screen_counts": {},
   "seen": [
     "D|0089|20261205",
