@@ -11,9 +11,7 @@
   "blocked_sites": [
     "예매목록"
   ],
-  "blocked_until": {
-    "예매목록": "2026-12-06T09:35:24+09:00"
-  },
+  "blocked_until": {},
   "gates": {
     "0059": {
       "dates": [
@@ -74,8 +72,8 @@
   "initialized": true,
   "last_block_warn": 1796514964.0894804,
   "last_full_scan": "2026-12-06T09:12:27+09:00",
-  "last_run": "2026-12-06T09:33:59+09:00",
-  "run_no": 84823,
+  "last_run": "2026-12-06T09:38:26+09:00",
+  "run_no": 84827,
   "screen_counts": {},
   "seen": [
     "D|0089|20261205",
