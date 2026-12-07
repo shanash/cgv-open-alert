@@ -6,10 +6,16 @@
     "MB1351|돌비시네마|어벤져스|schedule"
   ],
   "block_warned": false,
-  "blocked": false,
-  "blocked_at": null,
-  "blocked_sites": [],
-  "blocked_until": {},
+  "blocked": true,
+  "blocked_at": "2026-12-08T05:25:29+09:00",
+  "blocked_sites": [
+    "공고",
+    "예매목록"
+  ],
+  "blocked_until": {
+    "공고": "2026-12-08T05:40:26+09:00",
+    "예매목록": "2026-12-08T05:40:26+09:00"
+  },
   "gates": {
     "0059": {
       "dates": [
@@ -70,8 +76,8 @@
   "initialized": true,
   "last_block_warn": 1796601381.5597274,
   "last_full_scan": "2026-12-08T05:05:20+09:00",
-  "last_run": "2026-12-08T05:06:12+09:00",
-  "run_no": 85659,
+  "last_run": "2026-12-08T05:25:29+09:00",
+  "run_no": 85660,
   "screen_counts": {},
   "seen": [
     "D|0089|20261216",
