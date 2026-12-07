@@ -11,9 +11,7 @@
   "blocked_sites": [
     "공고"
   ],
-  "blocked_until": {
-    "공고": "2026-12-08T07:20:22+09:00"
-  },
+  "blocked_until": {},
   "gates": {
     "0059": {
       "dates": [
@@ -73,8 +71,8 @@
   "initialized": true,
   "last_block_warn": 1796601381.5597274,
   "last_full_scan": "2026-12-08T07:11:31+09:00",
-  "last_run": "2026-12-08T07:13:31+09:00",
-  "run_no": 85676,
+  "last_run": "2026-12-08T07:23:29+09:00",
+  "run_no": 85680,
   "screen_counts": {},
   "seen": [
     "D|0089|20261216",
